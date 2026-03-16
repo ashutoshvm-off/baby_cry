@@ -1,0 +1,51 @@
+# ==============================================================================
+# Baby Cry Diagnostic - Raspberry Pi 5 / Debian Trixie / Python 3.13
+# ==============================================================================
+# IMPORTANT — run setup_pi.sh instead of pip install directly.
+# That script installs numpy + scipy from apt first, then uses
+# --system-site-packages so librosa/torch can find them.
+#
+# Excluded from this file (installed via apt in setup_pi.sh):
+#   numpy, scipy           → python3-numpy python3-scipy
+#   tensorflow/tf_hub      → no Pi/Python 3.13 wheels exist
+#   kagglehub, gdown       → only needed for dataset download, not runtime
+#   pytest, pytest-asyncio, httpx  → dev-only
+# ==============================================================================
+
+# FastAPI & ASGI
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+websockets>=12.0
+
+# Data validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+
+# Audio Processing
+# numpy + scipy come from system-site-packages (apt)
+librosa>=0.10.1
+soundfile>=0.12.1
+sounddevice>=0.4.6
+# pyaudio disabled - use sounddevice instead (more reliable on ARM)
+
+# Machine Learning
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.40.0
+tokenizers>=0.19.0
+safetensors>=0.4.0
+accelerate>=0.30.0
+
+# PDF Generation
+reportlab>=4.0.0
+fpdf>=1.7.2
+
+# Utilities
+requests>=2.31.0
+tqdm>=4.66.0
+pillow>=10.0.0
+matplotlib>=3.8.0

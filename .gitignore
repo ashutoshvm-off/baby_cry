@@ -1,0 +1,62 @@
+# ===== Node =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+venv/
+.venv/
+env/
+
+# ===== ML Models & Data (large files) =====
+*.pt
+*.pth
+*.bin
+*.onnx
+*.h5
+*.tflite
+*.pkl
+models_pretrained/
+trained_weights/
+trained_classifiers/
+model_pulmonary_disease/
+ast_baby_cry_optimized/
+ast_respiratory_optimized/
+rf_baby_cry_model/
+data_baby_pulmonary/
+data_ingestion/datasets/
+
+# ===== Environment & Secrets =====
+.env
+.env.local
+.env.*.local
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Docker =====
+docker-compose.override.yml
+
+# ===== Misc =====
+*.log
+tmp/
+temp/
+reports/*.pdf

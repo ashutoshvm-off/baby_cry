@@ -1,0 +1,57 @@
+# ==============================================================================
+# Baby Cry Diagnostic System - Backend Dependencies
+# ==============================================================================
+
+# FastAPI & ASGI
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+websockets>=12.0
+
+# Data validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+
+# Audio Processing
+librosa>=0.10.1
+soundfile>=0.12.1
+scipy>=1.11.0
+numpy>=1.24.0,<2.0.0
+sounddevice>=0.4.6
+pyaudio>=0.2.14
+
+# Machine Learning - Core
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.40.0
+tokenizers>=0.19.0
+safetensors>=0.4.0
+accelerate>=0.30.0
+
+# TensorFlow (OPTIONAL - for native YAMNet, NOT supported on Python 3.13+)
+# Install manually if on Python <=3.12:
+#   pip install tensorflow>=2.16.0 tensorflow_hub>=0.16.0
+# tensorflow>=2.16.0
+# tensorflow_hub>=0.16.0
+
+# PDF Generation
+reportlab>=4.0.0
+fpdf>=1.7.2
+
+# Data Downloads
+kagglehub>=0.2.0
+gdown>=5.1.0
+requests>=2.31.0
+
+# Utilities
+tqdm>=4.66.0
+pillow>=10.0.0
+matplotlib>=3.8.0
+
+# Development
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0
